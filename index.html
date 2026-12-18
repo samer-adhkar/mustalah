@@ -276,6 +276,7 @@ var S=(function(){try{var o=JSON.parse(localStorage.getItem(KEY)||'{}');return {
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
 function ar(n){return String(n).replace(/[0-9]/g,function(d){return '٠١٢٣٤٥٦٧٨٩'[+d];});}
 function el(id){return document.getElementById(id);}
+function shortCh(t){return String(t).replace('الباب الأول: الخبر — ','');}
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
 function pctOf(id){var s=S.ch[id];if(!s||!s.total)return 0;return Math.round(s.best/s.total*100);}
 function overall(){var t=0;CH.forEach(function(c){t+=pctOf(c.id);});return Math.round(t/CH.length);}
