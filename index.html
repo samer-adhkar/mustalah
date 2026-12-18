@@ -314,7 +314,7 @@ function renderHome(){
     var s=S.ch[c.id], pr=pctOf(c.id);
     h+='<button class="ch" data-id="'+c.id+'">'
       +'<span class="num">'+ar(i+1)+'</span>'
-      +'<span class="t"><b>'+esc(c.title)+'</b><small>'+(s?('أفضل نتيجة '+ar(s.best)+' / '+ar(s.total)):esc(c.chapter))+'</small></span>'
+      +'<span class="t"><b>'+esc(c.title)+'</b><small>'+(s?('أفضل نتيجة '+ar(s.best)+' / '+ar(s.total)):esc(shortCh(c.chapter)))+'</small></span>'
       +(pr>=75?'<span class="done">تم ✓</span>':'')
       +(s?ring(pr,34,ar(pr),'sm'):'<span class="go">‹</span>')
       +'</button>';
