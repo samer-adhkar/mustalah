@@ -458,7 +458,7 @@ function boot(){
 }
 function renderFinal(){
   var f=S.final;
-  el('finalInfo').innerHTML='<h4>'+ar(16)+' سؤال من كل الأبواب</h4><p>الأسئلة بتتغير كل مرة، وفي تفسير بعد كل إجابة. النتيجة بتتحفظ.'+(f?'<br>أفضل نتيجة: <b style="color:var(--gold-3)">'+ar(f.best)+' / '+ar(f.total)+'</b>':'')+'</p>'
+  el('finalInfo').innerHTML='<h4>'+ar(60)+' سؤال من كل الأبواب</h4><p>الأسئلة بتتغير كل مرة، وفي تفسير بعد كل إجابة. النتيجة بتتحفظ.'+(f?'<br>أفضل نتيجة: <b style="color:var(--gold-3)">'+ar(f.best)+' / '+ar(f.total)+'</b>':'')+'</p>'
    +'<button class="btn wide" id="fStart">'+(f?'أعد الاختبار':'ابدأ الاختبار')+'</button>';
   el('fStart').onclick=startFinal;
 }
