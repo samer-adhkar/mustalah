@@ -1,5 +1,5 @@
 /* تيسير مصطلح الحديث — service worker: كل حاجة متخزنة، شغل أوفلاين كامل */
-var CACHE = 'mustalah-v1';
+var CACHE = 'mustalah-v2';
 var ASSETS = [
   './',
   './index.html',
@@ -7,7 +7,8 @@ var ASSETS = [
   './icon-192.png',
   './icon-512.png',
   './icon-maskable-512.png',
-  './apple-touch-icon.png'
+  './apple-touch-icon.png',
+  './bg.jpg'
 ];
 
 self.addEventListener('install', function (e) {

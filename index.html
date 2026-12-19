@@ -34,7 +34,11 @@ body{
   background-image:
     radial-gradient(120% 50% at 85% -6%, rgba(232,198,120,.10), transparent 60%),
     radial-gradient(90% 45% at 5% 0%, rgba(30,120,95,.28), transparent 62%),
-    linear-gradient(180deg,#0A2A23 0%, #061B16 45%, #061B16 100%);
+    linear-gradient(180deg, rgba(6,27,22,.80) 0%, rgba(6,27,22,.88) 38%, rgba(6,27,22,.93) 100%),
+    url("./bg.jpg");
+  background-size:auto,auto,auto,cover;
+  background-position:center top,center top,center center,center 10%;
+  background-repeat:no-repeat;
   background-attachment:fixed;
 }
 .app{max-width:520px;margin:0 auto;padding:0 18px calc(var(--nav-h) + var(--safe-b) + 26px)}
@@ -45,8 +49,10 @@ b,strong{font-weight:700}
 /* splash */
 #splash{position:fixed;inset:0;z-index:60;display:flex;flex-direction:column;align-items:center;justify-content:center;
   background:
-    radial-gradient(70% 45% at 50% 32%, rgba(232,198,120,.14), transparent 65%),
-    radial-gradient(90% 60% at 50% 100%, rgba(24,110,88,.45), transparent 70%),
+    radial-gradient(70% 45% at 50% 32%, rgba(232,198,120,.16), transparent 65%),
+    radial-gradient(90% 60% at 50% 100%, rgba(24,110,88,.40), transparent 70%),
+    linear-gradient(180deg, rgba(6,27,22,.62) 0%, rgba(6,27,22,.80) 60%, rgba(6,27,22,.92) 100%),
+    url("./bg.jpg") center/cover no-repeat,
     #061B16;
   transition:opacity .55s ease, visibility .55s}
 #splash.hide{opacity:0;visibility:hidden;pointer-events:none}
